@@ -24,6 +24,9 @@ export type Country = {
   vehicleCheck: string;
   // Driver terms (as in the app's cancellation & refund policy).
   driverCommission: string;
+  // A flat amount BuddyRide also takes per trip, on top of the percentage
+  // (the server's ADMIN_EXTRA_FEE_* settings). Nigeria has none.
+  driverFlatFee?: string;
   withdrawalEvery: string;
   minimumWithdrawal: string;
 };
@@ -39,6 +42,7 @@ export const COUNTRIES: Country[] = [
     emergency: "999",
     vehicleCheck: "a valid MOT",
     driverCommission: "18%",
+    driverFlatFee: "£0.20",
     withdrawalEvery: "every 5 days",
     minimumWithdrawal: "£20",
   },
@@ -52,6 +56,7 @@ export const COUNTRIES: Country[] = [
     emergency: "112",
     vehicleCheck: "a valid vehicle inspection (besiktning)",
     driverCommission: "18%",
+    driverFlatFee: "1.80 kr",
     withdrawalEvery: "every 5 days",
     minimumWithdrawal: "200 kr",
   },
@@ -78,6 +83,7 @@ export const COUNTRIES: Country[] = [
     emergency: "911",
     vehicleCheck: "your province's vehicle safety requirements",
     driverCommission: "19.5%",
+    driverFlatFee: "CA$0.30",
     withdrawalEvery: "every 5 days",
     minimumWithdrawal: "CA$50",
   },

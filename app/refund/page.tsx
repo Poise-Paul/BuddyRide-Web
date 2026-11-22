@@ -438,7 +438,10 @@ const sharedSections = (start: number) => [
                 <td className="py-2 pr-4">
                   {c.flag} {c.name}
                 </td>
-                <td className="py-2 pr-4">{c.driverCommission} of each trip fare</td>
+                <td className="py-2 pr-4">
+                  {c.driverCommission} of each trip fare
+                  {c.driverFlatFee ? ` + ${c.driverFlatFee} per trip` : ""}
+                </td>
                 <td className="py-2 pr-4">{c.withdrawalEvery}</td>
                 <td className="py-2">{c.minimumWithdrawal}</td>
               </tr>

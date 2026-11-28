@@ -11,21 +11,21 @@ type Props = {};
 const NewsSection = (_props: Props) => {
   const news = [
     {
-      img: "/work-person-04.jpg",
-      title: "5 Ways BuddyRide Makes Your Daily Commute More Affordable...",
-      date: "14/01/2026",
+      img: "/human-05.webp",
+      title: "5 Ways BuddyRide Makes Your Daily Commute More Affordable",
+      date: "28/11/2026",
       url: "https://medium.com/@buddyrideofficial/5-ways-buddyride-makes-your-daily-commute-more-affordable-7ad92f7971b8",
     },
     {
-      img: "/paypal-image.jpg",
-      title: "Why We Chose PayPal: Streamlining Global Payments Locally",
-      date: "16/01/2026",
+      img: "/stripe-payments.jpg",
+      title: "Why We Chose Stripe: Streamlining Payments Across Four Countries",
+      date: "28/11/2026",
       url: "https://medium.com/@buddyrideofficial/why-we-chose-paypal-streamlining-global-payments-locally-75b78711e340",
     },
     {
-      img: "/security.jpg",
+      img: "/safety-first.jpg",
       title: "Safety First: How We Protect Every “Buddy” on the Road",
-      date: "20/06/2025",
+      date: "28/11/2026",
       url: "https://medium.com/@buddyrideofficial/safety-first-how-we-protect-every-buddy-on-the-road-80d004993776",
     },
   ];
@@ -63,32 +63,33 @@ const NewsSection = (_props: Props) => {
               alt="news-section"
               className="h-full sm:rounded-l-2xl xm:rounded-t-2xl object-cover"
               radius="none"
-              src="/5-something.jpg"
+              src="/urban-mobility.jpg"
             />
           </div>
           <div className="flex flex-col gap-4 sm:max-w-[calc(100%-50%)] sm:rounded-r-2xl xm:rounded-b-2xl border-1 border-[#A6A6A6] bg-white p-5">
             <div className="flex items-center justify-between">
               <h1 className="font-bold xm:text-sm">News</h1>
-              <p className="text-black/50 xm:text-sm">03/06/2025</p>
+              <p className="text-black/50 xm:text-sm">28/11/2026</p>
             </div>
             <h1 className="md:text-2xl text-lg font-bold">
-              The Future of Urban Mobility in the UK and Nigeria
+              The Future of Urban Mobility: One App, Four Countries, Two Ways to
+              Ride
             </h1>
             {isSmall ? (
               <p className="text-sm text-black/50">
-                In bustling cities like London and Lagos, traditional
-                ride-sharing apps are struggling to keep pace with the realities
-                of urban life...
+                BuddyRide started in the UK and Nigeria. Today we also run in
+                Sweden and Canada, and each city gets the ride model that fits
+                it...
               </p>
             ) : (
               <p className="text-base text-black/50">
-                In bustling cities like London and Lagos, traditional
-                ride-sharing apps are struggling to keep pace with the realities
-                of urban life. High traffic congestion, rising costs, and safety
-                concerns have exposed the limits of conventional models. Riders
-                are left frustrated, while drivers face mounting challenges.
-                Enter BuddyRide—a platform designed to reimagine mobility for
-                local needs, not just global trends...
+                BuddyRide started in the UK and Nigeria. Today we also run in
+                Sweden and Canada, and we&apos;ve learned that one ride model
+                doesn&apos;t fit every city. In the UK and Sweden, you name your
+                price for an on-demand ride, private or shared. In Nigeria and
+                Canada, you join a carpool with a driver already heading your
+                way. Here&apos;s why we built BuddyRide around how each city
+                actually travels...
               </p>
             )}
             <Button
